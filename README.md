@@ -1,0 +1,4 @@
+This is a project made by Ahnaf Hasan Niloy, Anjum Us Samad Iram, Nihon Chowdhury for Web develpement project course. 
+
+Food waste is one of the most overlooked global problems. Every day, perfectly good food ends up in the trash, while many people still struggle to find their next meal. This gap inspired the idea for a Food Sharing & Waste Reduction Platform  a simple, community-based web application where people can share surplus food instead of wasting it.
+The main purpose of this system is to provide a convenient and secure way for people to share surplus food. It enables individuals, students, households, restaurants, and NGOs to donate excess food to those who need it. The platform aims to reduce food waste and support communities by making the food-sharing process faster and easier.
